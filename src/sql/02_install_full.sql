@@ -1,0 +1,80 @@
+USE ORION7;
+GO
+
+SET NOCOUNT ON;
+SET QUOTED_IDENTIFIER ON;
+SET ANSI_NULLS ON;
+GO
+
+-- ORION-7 REFERENCE DATA (GENERATED)
+INSERT INTO Destinations (nom, type_destination, delai_comm_minutes, taxes_douanieres, quota_max_kg) VALUES ('Terre', 'Planete', 0, 0.0, 500000);
+INSERT INTO Destinations (nom, type_destination, delai_comm_minutes, taxes_douanieres, quota_max_kg) VALUES ('Mars', 'Planete', 12, 15.5, 20000);
+INSERT INTO Destinations (nom, type_destination, delai_comm_minutes, taxes_douanieres, quota_max_kg) VALUES ('Titan', 'Lune', 75, 25.0, 5000);
+INSERT INTO Destinations (nom, type_destination, delai_comm_minutes, taxes_douanieres, quota_max_kg) VALUES ('Station ORION-7', 'Station', 0, 0.0, 100000);
+INSERT INTO Certifications (libelle) VALUES ('C-X1');
+INSERT INTO Certifications (libelle) VALUES ('C-X2');
+INSERT INTO Certifications (libelle) VALUES ('ISO-Space');
+INSERT INTO Certifications (libelle) VALUES ('Bio-Hazard');
+INSERT INTO Navettes VALUES ('SH-9573', 'NAXA', 43500, 2);
+INSERT INTO Navettes VALUES ('SH-4620', 'SpaceX-Nova', 5500, 3);
+INSERT INTO Navettes VALUES ('SH-6478', 'SpaceX-Nova', 42000, 1);
+INSERT INTO Navettes VALUES ('SH-6266', 'SpaceX-Nova', 37500, 4);
+INSERT INTO Navettes VALUES ('SH-7695', 'NAXA', 4500, 1);
+INSERT INTO Navettes VALUES ('SH-4295', 'NAXA', 20500, 3);
+INSERT INTO Navettes VALUES ('SH-1839', 'NAXA', 6500, 4);
+INSERT INTO Navettes VALUES ('SH-8636', 'SpaceX-Nova', 35000, 5);
+INSERT INTO Navettes VALUES ('SH-1368', 'NAXA', 21500, 4);
+INSERT INTO Navettes VALUES ('SH-9033', 'SpaceX-Nova', 8500, 3);
+INSERT INTO Acteurs VALUES ('IA-BUY-858', 'IA', 'KERNEL-f0c5fb35', 'v5.0');
+INSERT INTO Acteurs VALUES ('IA-RUN-905', 'IA', 'KERNEL-b79f69a5', 'v8.0');
+INSERT INTO Acteurs VALUES ('Ashley Lyons', 'Astronaute', NULL, NULL);
+INSERT INTO Acteurs VALUES ('Henry Fletcher', 'Ingenieur', NULL, NULL);
+INSERT INTO Acteurs VALUES ('Alejandro Morton', 'Ingenieur', NULL, NULL);
+INSERT INTO Acteurs VALUES ('IA-PROVIDE-680', 'IA', 'KERNEL-17a1d0ff', 'v2.0');
+INSERT INTO Acteurs VALUES ('Jocelyn Fisher', 'Ingenieur', NULL, NULL);
+INSERT INTO Acteurs VALUES ('Andrea Smith', 'Ingenieur', NULL, NULL);
+INSERT INTO Acteurs VALUES ('Tracy Wilson', 'Astronaute', NULL, NULL);
+INSERT INTO Acteurs VALUES ('Yvonne Rogers', 'Astronaute', NULL, NULL);
+INSERT INTO Acteurs VALUES ('Anita Burton', 'Ingenieur', NULL, NULL);
+INSERT INTO Acteurs VALUES ('Timothy Bryant', 'Ingenieur', NULL, NULL);
+INSERT INTO Acteurs VALUES ('Jared Avila', 'Ingenieur', NULL, NULL);
+INSERT INTO Acteurs VALUES ('Erika Bean', 'Ingenieur', NULL, NULL);
+INSERT INTO Acteurs VALUES ('IA-SIX-176', 'IA', 'KERNEL-b8f623ed', 'v3.0');
+INSERT INTO Acteurs VALUES ('Sara Ball', 'Astronaute', NULL, NULL);
+INSERT INTO Acteurs VALUES ('Matthew Barr', 'Astronaute', NULL, NULL);
+INSERT INTO Acteurs VALUES ('Megan Best', 'Ingenieur', NULL, NULL);
+INSERT INTO Acteurs VALUES ('Chris Franklin', 'Ingenieur', NULL, NULL);
+INSERT INTO Acteurs VALUES ('Lauren Santiago', 'Astronaute', NULL, NULL);
+INSERT INTO Acteurs VALUES ('Jessica Taylor', 'Ingenieur', NULL, NULL);
+INSERT INTO Acteurs VALUES ('Karen White', 'Astronaute', NULL, NULL);
+INSERT INTO Acteurs VALUES ('Hannah Byrd', 'Ingenieur', NULL, NULL);
+INSERT INTO Acteurs VALUES ('Margaret Lewis', 'Astronaute', NULL, NULL);
+INSERT INTO Acteurs VALUES ('Lisa Young', 'Astronaute', NULL, NULL);
+INSERT INTO Acteurs VALUES ('Erika Patterson', 'Ingenieur', NULL, NULL);
+INSERT INTO Acteurs VALUES ('Kristin Booth', 'Ingenieur', NULL, NULL);
+INSERT INTO Acteurs VALUES ('Robert Leonard', 'Astronaute', NULL, NULL);
+INSERT INTO Acteurs VALUES ('Sarah Mckay', 'Astronaute', NULL, NULL);
+INSERT INTO Acteurs VALUES ('Natalie Morales', 'Astronaute', NULL, NULL);
+INSERT INTO Acteurs VALUES ('Brian Moss', 'Ingenieur', NULL, NULL);
+INSERT INTO Acteurs VALUES ('IA-POLITICAL-918', 'IA', 'KERNEL-96a9036b', 'v8.0');
+INSERT INTO Acteurs VALUES ('IA-CONSUMER-345', 'IA', 'KERNEL-41895ea0', 'v4.0');
+INSERT INTO Acteurs VALUES ('IA-THEN-972', 'IA', 'KERNEL-e2ebde82', 'v8.0');
+INSERT INTO Acteurs VALUES ('Scott Scott', 'Astronaute', NULL, NULL);
+INSERT INTO Acteurs VALUES ('IA-LOSS-353', 'IA', 'KERNEL-f8a8cc05', 'v3.0');
+INSERT INTO Acteurs VALUES ('Brian Robinson', 'Ingenieur', NULL, NULL);
+INSERT INTO Acteurs VALUES ('Timothy Rose', 'Ingenieur', NULL, NULL);
+INSERT INTO Acteurs VALUES ('Jenna Dennis', 'Astronaute', NULL, NULL);
+INSERT INTO Acteurs VALUES ('Tracy Woods', 'Ingenieur', NULL, NULL);
+INSERT INTO Acteurs VALUES ('Mr. John Whitney', 'Ingenieur', NULL, NULL);
+INSERT INTO Acteurs VALUES ('Dr. Jocelyn Price', 'Ingenieur', NULL, NULL);
+INSERT INTO Acteurs VALUES ('Steven Wilson', 'Ingenieur', NULL, NULL);
+INSERT INTO Acteurs VALUES ('Edward Lewis', 'Astronaute', NULL, NULL);
+INSERT INTO Acteurs VALUES ('Janice Cox', 'Ingenieur', NULL, NULL);
+INSERT INTO Acteurs VALUES ('IA-WIND-651', 'IA', 'KERNEL-cb9a4d7f', 'v7.0');
+INSERT INTO Acteurs VALUES ('Monica Leon', 'Ingenieur', NULL, NULL);
+INSERT INTO Acteurs VALUES ('Joseph Hughes', 'Astronaute', NULL, NULL);
+INSERT INTO Acteurs VALUES ('Michelle Collins', 'Astronaute', NULL, NULL);
+INSERT INTO Acteurs VALUES ('IA-CERTAINLY-291', 'IA', 'KERNEL-89266be6', 'v4.0');
+
+PRINT 'Reference Data Loaded Successfully';
+GO
