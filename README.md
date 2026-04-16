@@ -2,7 +2,7 @@
 
 **A secure-by-design SQL Server architecture featuring built-in Role-Based Access Control (RBAC), automated compliance triggers, and granular audit logging.**
 
-[![Read on Medium](https://img.shields.io/badge/Medium-Read%20the%20Case%20Study-black?logo=medium)](LINK_TO_YOUR_MEDIUM_ARTICLE_HERE)
+[![Read on Medium](https://img.shields.io/badge/Medium-Read%20the%20Case%20Study-black?logo=medium)](https://medium.com/@haitam.lazaar/stop-trusting-your-app-how-to-implement-zero-trust-directly-in-sql-server-05a44b246aec)
 ![License](https://img.shields.io/badge/license-MIT-blue.svg)
 ![Status](https://img.shields.io/badge/status-stable-green.svg)
 
